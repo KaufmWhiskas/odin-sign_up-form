@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A simple sign-up form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="picture-side">
+        <img src="background.jpg" alt="A picture of a snowy landscape">
+        <img>
+        <h1 id="title">ODIN</h1>
+    </div>
+    <div id="form-side">
+        <div id="top-text">
+        <p class="top-text">This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.</p>
+        <p class="top-text">Sign up <em>now</em> to get started.</p>
+        <p class="top-text" id="top-text-bot">You <em>know</em> you want to.</p>
+        </div>
+
+            <form action="#" method="post">
+                <div id="form-part">
+                    <p>Let's do this!</p>
+                    <label for="fname">FIRST NAME</label>
+                    <input type="text" id="fname" name="fname">
+                    <label for="lname">LAST NAME</label>
+                    <input type="text" id="lname" name="lname">
+                    <label for="email">EMAIL</label>
+                    <input type="email" id="email" name="email">
+                    <label for="pnumber">PHONE NUMBER</label>
+                    <input type="tel" id="pnumber" name="pnumber">
+                    <label for="password">PASSWORD</label>
+                    <input type="password" id="password" name="password" required>
+                    <label for="cpassword">CONFIRM PASSWORD</label>
+                    <input type="password" id="cpassword" name="cpassword" required>
+                </div>
+                <button type="submit">Create Account</button>
+                <p>Already have an account? <a href="index.html">Log in</a></p>
+            </form>
+    </div>
+</body>
+</html>
